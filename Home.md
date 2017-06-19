@@ -40,6 +40,6 @@ Give your players access to creative mode - safely - without jeopardising surviv
 * Disables creating Wither, Snow Golem and Iron Golem
 
 ## Possible use cases
-* Build competitions in survival servers
+* Building competitions in survival servers
 * Safe and convenient creative mode for builders, owners and other staff members
-* Sell creative usage rights for in-game money without ruining survival experience for others
+* Sell creative mode for in-game money without ruining survival experience for others
