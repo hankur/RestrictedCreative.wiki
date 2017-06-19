@@ -12,3 +12,7 @@
   * Deletes ALL tracking data from database. CANNOT UNDO. _(full restart is required for changes to take effect)_
   * Permission:
     * rc.commands.delete
+* /rc convert cc
+  * Converts old Creative Control block and entity data to RestrictedCreative plugin data _(be sure to edit "converter.cc" value accordingly before running this command; )_
+  * Permission:
+    * rc.commands.convert.cc
