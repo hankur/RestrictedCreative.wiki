@@ -5,27 +5,33 @@ Give your players access to creative mode - safely - without jeopardising surviv
 * Extremely lightweight - best performance of any similar plugins
 * Fully customizable:
   * most of the features can be configured
-  * every message can be changed
-  * command and it's aliases can be changed
+  * every message can be changed (or disabled)
+  * command's aliases can be changed
 * Permissions to bypass any of the restrictions
+* Add certain permissions to players in creative mode
 * Supports MySQL and SQLite
+  * convert data from other plugins, such as Limited Creative, GameMode Inventories and Creative Control
+  * convert data between MySQL and SQLite
+  * delete all plugin data with one command
+* Supports other block-protection plugins
 * Can be disabled in certain worlds
 * Separates Creative inventory (with XP and potion effects)
 * Swithces back to default gamemode on login
-* Forces Creative players to wear distinguishable armor 
+* Forces Creative players to wear distinguishable armor
 * Tracks placed blocks/items
-  * tracks pushing with pistons
+  * tracks pushing/pulling with pistons
   * tracks falling blocks
-  * tracks placed boats and minecarts
-  * removes drops on break
+  * tracks placed boats, minecarts, armor stands and other entities
+  * removes drops on break/destory
 * Disables interacting with inventories, signs and entities
 * Disables copying chests' contents with middle-click
 * Disables dropping and picking up items
+  * removes drops on player's death
 * Disables specific commands (with powerful RegEx)
 * Disables PVP and PVE
-* Disables using/placing certain blocks/items
-* Disables spawning mobs from mobeggs
-* Disables breaking certain blocks/items 
+* Disables mob breeding
+* Disables using/placing/breaking certain blocks/items
+* Disables throwing/shooting items
 * Disables creating Wither, Snow Golem and Iron Golem
 
 ## Possible use cases
