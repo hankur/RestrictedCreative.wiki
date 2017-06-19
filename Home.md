@@ -12,7 +12,7 @@ Give your players **access to creative mode** - _safely_ - without jeopardising 
 * Permissions to **bypass** any of the restrictions
 * Adds certain permissions to players in creative mode (using Vault)
 * Supports **MySQL** and **SQLite**
-  * **convert data** from other popular plugins, such as GameMode Inventories and Creative Control
+  * **convert data** from other popular plugins, such as [GameMode Inventories](https://dev.bukkit.org/projects/gamemodeinventories) and [Creative Control](https://www.spigotmc.org/resources/creativecontrolbykubqoa.9988/)
   * convert data between MySQL and SQLite
   * delete all plugin data with one command
 * Supports other block-protection plugins
