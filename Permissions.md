@@ -7,6 +7,7 @@ permissions:
         children:
             rc.commands.*: true
             rc.bypass.*: true
+            rc.convert.*: true
             
     rc.commands.*:
         description: Allows every command.
@@ -33,6 +34,13 @@ permissions:
             rc.bypass.combat.pvp: true
             rc.bypass.combat.pve: true
             rc.bypass.blacklist: true
+    rc.convert.*:
+        description: Allows every converter command.
+        default: OP
+        children:
+            rc.convert.cc: true
+            rc.convert.gmi: true
+            rc.convert.sql: true
 
     rc.commands.main:
         description: Allows to use the main command.
@@ -92,4 +100,14 @@ permissions:
     rc.bypass.blacklist:
         description: Allows to use items/blocks listed in blacklist while in creative mode.
         default: false
+
+    rc.convert.cc:
+        description: Allows to use the Creative Control convert command.
+        default: OP
+    rc.convert.gmi:
+        description: Allows to use the GameMode Inventories convert command.
+        default: OP
+    rc.convert.sql:
+        description: Allows to use the MySQL <-> SQLite command.
+        default: OP
 ```
