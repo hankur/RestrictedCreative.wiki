@@ -29,12 +29,14 @@ Give your players **access to creative mode** - _safely_ - without jeopardising 
   * **removes drops** on break/destory
   * doesn't track blocks/items in whitelist
 * Disables **interacting** with inventories, signs and entities
+  * can't open chests, villager shops, chest minecarts etc
+  * can't use sign shops etc
+  * including animal **breeding**
 * Disables copying chests' contents with **middle-click**
 * Disables **dropping** and **picking up** items
   * **removes drops** on player's death
 * Disables **specific commands** (with powerful **RegEx**)
 * Disables **PVP** and **PVE**
-* Disables animal **breeding**
 * Disables **using**/**placing**/**breaking** certain blocks/items
 * Disables **throwing**/**shooting** items
 * Disables creating **Withers**, **Snow Golems** and **Iron Golems**
