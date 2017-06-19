@@ -16,6 +16,7 @@ permissions:
             rc.commands.main: true
             rc.commands.reload: true
             rc.commands.delete: true
+            rc.commands.convert: true
     rc.bypass.*:
         description: Allows to bypass everything.
         default: false
@@ -34,13 +35,6 @@ permissions:
             rc.bypass.combat.pvp: true
             rc.bypass.combat.pve: true
             rc.bypass.blacklist: true
-    rc.convert.*:
-        description: Allows every converter command.
-        default: OP
-        children:
-            rc.convert.cc: true
-            rc.convert.gmi: true
-            rc.convert.sql: true
 
     rc.commands.main:
         description: Allows to use the main command.
@@ -50,6 +44,9 @@ permissions:
         default: OP
     rc.commands.delete:
         description: Allows to use the delete command.
+        default: OP
+    rc.commands.convert:
+        description: Allows to use the conversion command.
         default: OP
         
     rc.bypass.disabled-worlds:
@@ -100,14 +97,4 @@ permissions:
     rc.bypass.blacklist:
         description: Allows to use items/blocks listed in blacklist while in creative mode.
         default: false
-
-    rc.convert.cc:
-        description: Allows to use the Creative Control convert command.
-        default: OP
-    rc.convert.gmi:
-        description: Allows to use the GameMode Inventories convert command.
-        default: OP
-    rc.convert.sql:
-        description: Allows to use the MySQL <-> SQLite command.
-        default: OP
 ```
