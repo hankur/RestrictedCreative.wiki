@@ -1,4 +1,4 @@
-´´´
+```
 # database:
 #   type: mysql or sqlite
 #   username: name of the mysql database user
@@ -156,4 +156,4 @@ blacklists:
   - 'ENDER_PORTAL_FRAME'
   
   whitelist: []
-´´´
+```
