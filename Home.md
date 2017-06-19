@@ -3,26 +3,31 @@ Give your players access to creative mode - safely - without jeopardising surviv
 
 ## Features
 * Extremely lightweight - best performance of any similar plugins
-* Fully customizable:
+  * all interactions with database are handled async
+  * millions of tracked blocks won't affect performance more than a couple of blocks - only loading times will increase on startup (still async) 
+* Fully customizable
   * most of the features can be configured
   * every message can be changed (or disabled)
-  * command's aliases can be changed
+  * command's aliases and description can be changed
 * Permissions to bypass any of the restrictions
-* Add certain permissions to players in creative mode
+* Adds certain permissions to players in creative mode (using Vault)
 * Supports MySQL and SQLite
   * convert data from other plugins, such as Limited Creative, GameMode Inventories and Creative Control
   * convert data between MySQL and SQLite
   * delete all plugin data with one command
 * Supports other block-protection plugins
 * Can be disabled in certain worlds
-* Separates Creative inventory (with XP and potion effects)
+* Separates creative inventory (with XP and potion effects)
+  * restores survival inventory (along with XP and effects) when switching back
 * Swithces back to default gamemode on login
-* Forces Creative players to wear distinguishable armor
+* Forces creative players to wear distinguishable armor
 * Tracks placed blocks/items
   * tracks pushing/pulling with pistons
   * tracks falling blocks
   * tracks placed boats, minecarts, armor stands and other entities
+  * tracks items inserted into item frames, flower pots, jukeboxes etc
   * removes drops on break/destory
+  * doesn't track blocks/items in whitelist
 * Disables interacting with inventories, signs and entities
 * Disables copying chests' contents with middle-click
 * Disables dropping and picking up items
