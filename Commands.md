@@ -15,12 +15,12 @@
 * /rc convert cc
   * Converts old Creative Control block and entity data to RestrictedCreative plugin data _(be sure to edit "converter.cc" value accordingly before running this command; full restart is required to put new data to use)_
   * Permission:
-    * rc.commands.convert.cc
+    * rc.commands.convert
 * /rc convert gmi
   * Converts old GameMode Inventories block and entity data to RestrictedCreative plugin data _(full restart is required to put new data to use)_
   * Permission:
-    * rc.commands.convert.gmi
+    * rc.commands.convert
 * /rc convert sql
   * Converts old data from the other SQL database to current one _(make sure you have the new database type written in "database.type" in config; for example, if you have "SQLite" as the database type in config, then running this command will convert old data from MySQL to SQLite)_
   * Permission:
-    * rc.commands.convert.sql
+    * rc.commands.convert
