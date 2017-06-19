@@ -1,1 +1,0 @@
-[Spigot page](spigotmc.org)
