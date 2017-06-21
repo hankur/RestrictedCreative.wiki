@@ -31,7 +31,7 @@ Give your players **access to creative mode** - _safely_ - without jeopardising 
 * Disables **interacting** with inventories, signs and entities
   * can't open chests, villager shops, chest minecarts etc
   * can't use sign shops etc
-  * including animal **breeding**
+* Disables animal **breeding**
 * Disables copying chests' contents with **middle-click**
 * Disables **dropping** and **picking up** items
   * **removes drops** on player's death
