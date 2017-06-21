@@ -25,7 +25,7 @@ Give your players **access to creative mode** - _safely_ - without jeopardising 
   * tracks pushing/pulling with **pistons**
   * tracks **falling blocks**
   * tracks placed boats, minecarts, armor stands and other **entities**
-  * tracks items inserted into **item frames**, flower pots etc
+  * tracks items inserted into **item frames**, flower pots, jukeboxes etc
   * **removes drops** on break/destory
   * doesn't track blocks/items in whitelist
 * Disables **interacting** with inventories, signs and entities
