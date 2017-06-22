@@ -28,9 +28,9 @@ Give your players **access to creative mode** - _safely_ - without jeopardising 
   * tracks items inserted into **item frames**
   * **removes drops** on break/destory
   * doesn't track blocks/items in whitelist
-* Disables **interacting** with inventories, signs and entities
+* Disables **interacting** with inventories and entities
   * can't open chests, villager shops, chest minecarts etc
-  * can't use sign shops etc
+  * can't rotate items in item frames etc
 * Disables animal **breeding**
 * Disables copying chests' contents with **middle-click**
 * Disables **dropping** and **picking up** items
