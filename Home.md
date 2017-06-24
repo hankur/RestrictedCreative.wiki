@@ -26,7 +26,7 @@ Features
 * **Tracks** placed blocks/items
   * tracks pushing/pulling with **pistons**
   * tracks **falling blocks**
-  * tracks placed boats, minecarts, armor stands and other **entities**
+  * tracks placed **boats**, **minecarts**, **item frames**, **paintings** and **armor stands**
   * tracks items inserted into **item frames**
   * **removes drops** on break/destory
   * doesn't track blocks/items in whitelist
