@@ -1,6 +1,6 @@
 Description
 ---
-Give your players **access to creative mode** - _safely_ - without jeopardising survival experience! RestrictedCreative uses **very little resources** and is **extremely customizable**. It covers all basic creative limiting functions, such as separate inventories, block placement tracking and disabling interactions with inventories, while including several new useful features, for example changing default command, forcing colorful armor and disabling interaction with shops on signs. With this plugin you have your **creative players under control**, because they have **no way** to pass items from creative to survival mode!
+Give your players **access to creative mode** - _safely_ - without jeopardising survival experience! RestrictedCreative uses **very little resources** and is **extremely customizable**. It covers all basic creative limiting functions, such as separate inventories, block placement tracking and disabling interactions with inventories, while including several new useful features, for example providing customizable command for changing gamemodes, forcing colorful armor and disabling interaction with touch holograms. With this plugin you have your **creative players under control**, because they have **no way** to pass items from creative to survival mode!
 
 Features
 ---
