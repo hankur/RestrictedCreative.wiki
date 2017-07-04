@@ -22,19 +22,22 @@ permissions:
         default: false
         children:
             rc.bypass.separate-invs: true
-            rc.bypass.force-armor: true
+            rc.bypass.armor: true
             rc.bypass.track.save-blocks: true
             rc.bypass.track.remove-drops: true
             rc.bypass.disable.interact.inventories: true
             rc.bypass.disable.interact.signs: true
             rc.bypass.disable.interact.entities: true
+            rc.bypass.disable.interact.breeding: true
             rc.bypass.disable.item.drop: true
             rc.bypass.disable.item.pickup: true
             rc.bypass.disable.commands: true
             rc.bypass.disable.middle-click: true
             rc.bypass.combat.pvp: true
             rc.bypass.combat.pve: true
-            rc.bypass.blacklist: true
+            rc.bypass.blacklist.place: true
+            rc.bypass.blacklist.interact: true
+            rc.bypass.blacklist.break: true
 
     rc.commands.main:
         description: Allows to use the main command.
@@ -55,7 +58,7 @@ permissions:
     rc.bypass.separate-invs:
         description: Allows to have same inventory for both creative and survival/adventure.
         default: false
-    rc.bypass.force-armor:
+    rc.bypass.armor:
         description: Allows to bypass armor forcing in creative mode.
         default: false
     rc.bypass.track.save-blocks:
@@ -72,6 +75,9 @@ permissions:
         default: false
     rc.bypass.disable.interact.entities:
         description: Allows to interact with entities in creative mode.
+        default: false
+    rc.bypass.disable.interact.breeding:
+        description: Allows to breed animals in creative mode.
         default: false
     rc.bypass.disable.item.drop:
         description: Allows to drop items in creative mode.
@@ -94,7 +100,27 @@ permissions:
     rc.bypass.combat.pve:
         description: Allows to hit other entities while in creative mode.
         default: false
-    rc.bypass.blacklist:
-        description: Allows to use items/blocks listed in blacklist while in creative mode.
+    rc.bypass.blacklist.place:
+        description: Allows to place items/blocks listed in blacklist while in creative mode.
+        default: false
+    rc.bypass.blacklist.interact:
+        description: Allows to use/interact with items/blocks listed in blacklist while in creative mode.
+        default: false
+    rc.bypass.blacklist.break:
+        description: Allows to break items/blocks listed in blacklist while in creative mode.
         default: false
 ```
+
+In addition to above list:
+```
+    rc.bypass.blacklist.place.<material enum>:
+        description: Allows to place specific item/block listed in blacklist while in creative mode.
+        default: false
+    rc.bypass.blacklist.interact.<material enum>:
+        description: Allows to use/interact with specific item/block listed in blacklist while in creative mode.
+        default: false
+    rc.bypass.blacklist.break.<material enum>:
+        description: Allows to break specific item/block listed in blacklist while in creative mode.
+        default: false
+```
+Available values are listed here (for the latest Spigot version): https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
