@@ -21,7 +21,9 @@ permissions:
         description: Allows to bypass everything.
         default: false
         children:
+            rc.bypass.disabled-worlds: true
             rc.bypass.separate-invs: true
+            rc.bypass.remove-invalid-items: true
             rc.bypass.armor: true
             rc.bypass.track.save-blocks: true
             rc.bypass.track.remove-drops: true
@@ -57,6 +59,9 @@ permissions:
         default: false
     rc.bypass.separate-invs:
         description: Allows to have same inventory for both creative and survival/adventure.
+        default: false
+    rc.bypass.remove-invalid-items:
+        description: Allows to use invalid items (also items with custom NBT).
         default: false
     rc.bypass.armor:
         description: Allows to bypass armor forcing in creative mode.
