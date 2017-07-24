@@ -120,12 +120,12 @@ In addition to above list:
 ```
     rc.bypass.blacklist.place.<material enum>:
         description: Allows to place specific item/block listed in blacklist while in creative mode.
-        default: false
+        default: OP
     rc.bypass.blacklist.interact.<material enum>:
         description: Allows to use/interact with specific item/block listed in blacklist while in creative mode.
-        default: false
+        default: OP
     rc.bypass.blacklist.break.<material enum>:
         description: Allows to break specific item/block listed in blacklist while in creative mode.
-        default: false
+        default: OP
 ```
 Available values are listed here (for the latest Spigot version): https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
