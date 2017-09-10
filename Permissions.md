@@ -22,6 +22,7 @@ permissions:
         default: false
         children:
             rc.bypass.disabled-worlds: true
+            rc.bypass.disabled-regions: true
             rc.bypass.separate-invs: true
             rc.bypass.remove-invalid-items: true
             rc.bypass.armor: true
@@ -56,6 +57,9 @@ permissions:
         
     rc.bypass.disabled-worlds:
         description: Allows to go into disabled worlds in creative mode.
+        default: false
+    rc.bypass.disabled-regions:
+        description: Allows to enter creative mode and place blocks/items in disabled regions in creative mode.
         default: false
     rc.bypass.separate-invs:
         description: Allows to have same inventory for both creative and survival/adventure.
