@@ -71,7 +71,7 @@ permissions:
         description: Allows to bypass armor forcing in creative mode.
         default: false
     rc.bypass.track.save-blocks:
-        description: Allows to place blocks in creative mode that will not be saved.
+        description: Allows to place blocks in creative mode (and/or using WorldEdit) that will not be saved.
         default: false
     rc.bypass.track.remove-drops:
         description: Allows to get drops from blocks placed in creative mode.
