@@ -13,11 +13,15 @@
   * Permission:
     * rc.commands.delete
 * **/rc convert cc**
-  * Converts old Creative Control block and entity data to RestrictedCreative plugin data _(be sure to edit "converter.cc" value accordingly before running this command; only block, vehicle and hanging entity data is converted; full restart is required to put new data to use)_
+  * Converts old Creative Control block and entity data to RestrictedCreative plugin data _(make sure both RC and CC use the same database; be sure to edit "converter.cc" value accordingly before running this command; only block, vehicle and hanging entity data is converted; full restart is required to put new data to use)_
   * Permission:
     * rc.commands.convert
 * **/rc convert gmi**
   * Converts old GameMode Inventories block and entity data to RestrictedCreative plugin data _(only block and armor stand data is converted; full restart is required to put new data to use)_
+  * Permission:
+    * rc.commands.convert
+* **/rc convert sc**
+  * Converts old ShareControl block data to RestrictedCreative plugin data _(make sure both RC and SC use the same database; be sure to edit "converter.sc" value accordingly before running this command; only block data is converted; full restart is required to put new data to use)_
   * Permission:
     * rc.commands.convert
 * **/rc convert sql**
