@@ -28,3 +28,19 @@
   * Converts old data from the other SQL database to current one _(make sure you have the new database type written in "database.type" in config; for example, if you have "SQLite" as the database type in config, then running this command will convert old data from MySQL to SQLite)_
   * Permission:
     * rc.commands.convert
+* **/rc block add**
+  * Right-click a block/entity you want to add to the database. Type "/rc block add" again to cancel.
+  * Permission:
+    * rc.commands.block
+* **/rc block remove**
+  * Right-click a block/entity you want to remove from the database. Type "/rc block remove" again to cancel.
+  * Permission:
+    * rc.commands.block
+* **/rc block info**
+  * Right-click a block/entity you want to know more about. Type "/rc block info" again to cancel.
+  * Permission:
+    * rc.commands.block
+* **/rc block stats**
+  * Shows how many creative placed blocks and entities are there in the current server.
+  * Permission:
+    * rc.commands.block
