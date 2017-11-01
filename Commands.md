@@ -41,6 +41,6 @@
   * Permission:
     * rc.commands.block
 * **/rc block stats**
-  * Shows how many creative placed blocks and entities are there in the current server.
+  * Shows how many creative placed blocks and entities are there in the server.
   * Permission:
     * rc.commands.block
