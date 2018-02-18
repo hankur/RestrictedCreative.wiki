@@ -41,6 +41,7 @@ Invalid items include _BARRIER, COMMAND, COMMAND_CHAIN, COMMAND_REPEATING, COMMA
   * **color**: leather armor color value (from this site, for example: https://minecraftcommand.science/armor-color)
 * **permissions**:
   * **enabled**: whether or not to give special permissions to players in creative mode
+  * **vault**: whether or not to use Vault to handle permissions - REQUIRES VAULT
   * **list**: list of permissions that are added, when player is put into creative mode, and removed, when their creative mode is removed; to remove a permission instead of adding, just add "-" in front of it
 * **disable**:
   * **interact**:
