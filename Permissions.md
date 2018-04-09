@@ -24,6 +24,7 @@ permissions:
             rc.bypass.disabled-worlds: true
             rc.bypass.disabled-regions: true
             rc.bypass.separate-invs: true
+            rc.bypass.separate-effects: true
             rc.bypass.remove-invalid-items: true
             rc.bypass.armor: true
             rc.bypass.track.save-blocks: true
@@ -63,6 +64,9 @@ permissions:
         default: false
     rc.bypass.separate-invs:
         description: Allows to have same inventory for both creative and survival/adventure.
+        default: false
+    rc.bypass.separate-effects:
+        description: Allows to have same potion effects for both creative and survival/adventure.
         default: false
     rc.bypass.remove-invalid-items:
         description: Allows to use invalid items (also items with custom NBT).
