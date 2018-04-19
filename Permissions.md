@@ -40,6 +40,8 @@ permissions:
             rc.bypass.disable.middle-click: true
             rc.bypass.combat.pvp: true
             rc.bypass.combat.pve: true
+            rc.bypass.blacklist.items.name: true
+            rc.bypass.blacklist.items.lore: true
             rc.bypass.blacklist.place: true
             rc.bypass.blacklist.interact: true
             rc.bypass.blacklist.break: true
@@ -116,6 +118,12 @@ permissions:
         default: false
     rc.bypass.combat.pve:
         description: Allows to hit other entities while in creative mode.
+        default: false
+    rc.bypass.blacklist.items.name:
+        description: Allows to have items with blacklisted names in their inventory while in creative mode.
+        default: false
+    rc.bypass.blacklist.items.lore:
+        description: Allows to have items with blacklisted lores in their inventory while in creative mode.
         default: false
     rc.bypass.blacklist.place:
         description: Allows to place items/blocks listed in blacklist while in creative mode.
