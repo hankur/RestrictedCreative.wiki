@@ -44,6 +44,9 @@ Invalid items include _BARRIER, COMMAND, COMMAND_CHAIN, COMMAND_REPEATING, COMMA
   * **vault**: whether or not to use Vault to handle permissions - REQUIRES VAULT
   * **list**: list of permissions that are added, when player is put into creative mode, and removed, when their creative mode is removed; to remove a permission instead of adding, just add "-" in front of it
 * **disable**:
+  * **creative**:
+    * **below-y**: if a creative player goes below specified Y level (height), their creative mode will be removed (set to -1 to disable)
+    * **above-y**: if a creative player goes above specified Y level (height), their creative mode will be removed (set to -1 to disable)
   * **interact**:
     * **inventories**: whether to disable interaction with inventories (chests, hoppers, villagers etc)
     * **entities**: whether to disable interaction (right-clicking) with entities (breeding, armor stands, touch holograms etc, excluding item frames)
@@ -52,7 +55,7 @@ Invalid items include _BARRIER, COMMAND, COMMAND_CHAIN, COMMAND_REPEATING, COMMA
     * **drop**: whether to disable dropping items in creative mode 
     * **pickup**: whether to disable item pickup in creative mode
     * **throw**: whether to disable throwing/shooting items (splash potions, eggs, arrows etc)
-  * **commands**: list of commands which are disabled for creative players; supports powerful RegEx - http://regexr.com/; if you want to allow every command, delete the list and put _[]_ after _commands:_
+  * **commands**: list of (lowercase) commands which are disabled for creative players; uses powerful RegEx - http://regexr.com/ (listed command must be matched 100% in order for it to be blocked, that's why `(.*)` are used); if you want to allow every command, delete the list and put _[]_ after _commands:_
   * **combat**:
     * **pvp**: whether to disable player vs player combat
     * **pve**: whether to disable player vs entity combat
@@ -74,7 +77,10 @@ If you wish to disable a message, replace it with _''_. Text formatting is suppo
 
 ## Blacklists
 Available values are listed here (for the latest Spigot version): https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html.  
-If you want to allow everything, delete the list and put _[]_ after _use:_, _interact:_ and/or _break:_
+If you want to allow everything, delete the list and put _[]_ after _use:_, _interact:_, _break:_, _name:_ and/or _lore:_
+* **items**:
+  * **name**: list of names (or parts of them) of items that will be confiscated from creative players
+  * **lore**: list of lores (or parts of them) of items that will be confiscated from creative players
 * **place**: list of items that creative players cannot place
 * **interact**:
   * **in-hand**: list of items that, while holding in hand, creative players cannot use/interact with anything.  
