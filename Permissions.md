@@ -36,7 +36,7 @@ permissions:
             rc.bypass.disable.item.drop: true
             rc.bypass.disable.item.pickup: true
             rc.bypass.disable.commands: true
-            rc.bypass.disable.creative: true
+            rc.bypass.disable.move: true
             rc.bypass.disable.middle-click: true
             rc.bypass.combat.pvp: true
             rc.bypass.combat.pve: true
@@ -107,7 +107,7 @@ permissions:
     rc.bypass.disable.commands:
         description: Allows to use disabled commands in creative mode.
         default: false
-    rc.bypass.disable.creative:
+    rc.bypass.disable.move:
         description: Allows to move below and above disabled Y levels in creative mode.
         default: false
     rc.bypass.disable.middle-click:
