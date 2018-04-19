@@ -44,7 +44,7 @@ Invalid items include _BARRIER, COMMAND, COMMAND_CHAIN, COMMAND_REPEATING, COMMA
   * **vault**: whether or not to use Vault to handle permissions - REQUIRES VAULT
   * **list**: list of permissions that are added, when player is put into creative mode, and removed, when their creative mode is removed; to remove a permission instead of adding, just add "-" in front of it
 * **disable**:
-  * **creative**:
+  * **move**:
     * **below-y**: if a creative player goes below specified Y level (height), their creative mode will be removed (set to -1 to disable)
     * **above-y**: if a creative player goes above specified Y level (height), their creative mode will be removed (set to -1 to disable)
   * **interact**:
