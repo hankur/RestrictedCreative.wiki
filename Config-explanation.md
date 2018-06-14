@@ -33,9 +33,13 @@ Invalid items include _BARRIER, COMMAND, COMMAND_CHAIN, COMMAND_REPEATING, COMMA
 * **command**:
   * **description**: the main command description
   * **aliases**: other forms of the main command
-* **regions**: REQUIRES WORLDGUARD
-  * **enabled**: whether using creative should be limited to certain region(s)
-  * **whitelist**: list of WorldGuard region names (CaSe SeNsItIvE) where entering creative mode (via the main command) and placing blocks/items in creative mode is allowed
+* **regions**: if both modules are enabled, it will allow players to use creative mode in both their owned regions and whitelisted ones
+  * **owner-based**: 
+    * **enabled**: whether using creative should be limited to region(s) owned by the player
+    * **allow-members**: whether using creative should be also allowed in region(s) the player is a member in (above must be true)
+  * **whitelist**: REQUIRES WORLDGUARD
+    * **enabled**: whether using creative should be limited to listed region(s)
+    * **list**: list of WorldGuard region names (CaSe SeNsItIvE) where entering creative mode (via the main command) and placing blocks/items in creative mode is allowed
 * **armor**:
   * **enabled**: whether to automatically put non-removable colored armor on creative players
   * **color**: leather armor color value (from this site, for example: https://minecraftcommand.science/armor-color)
@@ -71,7 +75,7 @@ If you wish to disable a message, replace it with _''_. Text formatting is suppo
 * _%mills%_ is replaced with time taken by the task (only on _db-done_)
 * _%blocks%_ is replaced with number of blocks processed by the task (only on _db-added_, _db-removed_, _db-loaded_)
 * _%material%_ is replaced with material name of the block (only on _block-added_, _block-removed_, _block-info-true_, _block-info-false_)
-* _%total%_ is replaced with total blocks and entities count (only on block-stats)
+* _%total%_ is replaced with total blocks and entities count (only on _block-stats_)
 
 ***
 
