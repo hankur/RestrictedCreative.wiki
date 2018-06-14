@@ -34,7 +34,7 @@ Invalid items include _BARRIER, COMMAND, COMMAND_CHAIN, COMMAND_REPEATING, COMMA
   * **description**: the main command description
   * **aliases**: other forms of the main command
 * **regions**: if both modules are enabled, it will allow players to use creative mode in both their owned regions and whitelisted ones
-  * **owner-based**: 
+  * **owner-based**: REQUIRES WORLDGUARD OR GRIEFPREVENTION
     * **enabled**: whether using creative should be limited to region(s) owned by the player
     * **allow-members**: whether using creative should be also allowed in region(s) the player is a member in (above must be true)
   * **whitelist**: REQUIRES WORLDGUARD
