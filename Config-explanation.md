@@ -36,13 +36,13 @@ Invalid items include _BARRIER, COMMAND, COMMAND_CHAIN, COMMAND_REPEATING, COMMA
 * **regions**: if both modules are enabled, it will allow players to use creative mode in both their owned regions and whitelisted ones
   * **owner-based**: REQUIRES WORLDGUARD OR GRIEFPREVENTION
     * **enabled**: whether using creative should be limited to region(s) owned by the player
-    * **allow-members**: whether using creative should be also allowed in region(s) the player is a member in (above must be true)
+    * **allow-members**: whether using creative should be also allowed in region(s) the player is a member in (above must be true) REQUIRES WORLDGUARD
   * **whitelist**: REQUIRES WORLDGUARD
     * **enabled**: whether using creative should be limited to listed region(s)
     * **list**: list of WorldGuard region names (CaSe SeNsItIvE) where entering creative mode (via the main command) and placing blocks/items in creative mode is allowed
 * **armor**:
   * **enabled**: whether to automatically put non-removable colored armor on creative players
-  * **color**: leather armor color value (from this site, for example: https://minecraftcommand.science/armor-color)
+  * **color**: leather armor "Minecraft color value" (from this site, for example: https://minecraftcommand.science/armor-color)
 * **permissions**:
   * **enabled**: whether or not to give special permissions to players in creative mode
   * **vault**: whether or not to use Vault to handle permissions - REQUIRES VAULT
