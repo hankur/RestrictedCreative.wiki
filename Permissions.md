@@ -138,14 +138,19 @@ permissions:
 
 In addition to above list:
 ```
-    rc.bypass.blacklist.place.<material enum>:
+    rc.bypass.blacklist.place.<Material enum>:
         description: Allows to place specific item/block listed in blacklist while in creative mode.
         default: OP
-    rc.bypass.blacklist.interact.<material enum>:
+    rc.bypass.blacklist.interact.<Material enum>:
         description: Allows to use/interact with specific item/block listed in blacklist while in creative mode.
         default: OP
-    rc.bypass.blacklist.break.<material enum>:
+    rc.bypass.blacklist.break.<Material enum>:
         description: Allows to break specific item/block listed in blacklist while in creative mode.
         default: OP
+    rc.bypass.disable.interact.inventories.<InventoryType enum>:
+        description: Allows to interact with specific inventory types in creative mode.
+        default: false
 ```
-Available values are listed here (for the latest Spigot version): https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+Available values are listed here (for the latest Spigot version):
+* Material enums - https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+* InventoryType enums - https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html
