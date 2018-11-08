@@ -26,7 +26,7 @@ REMEMBER: converter only works for MySQL databases, so be sure to use MySQL for 
   * **enabled**: whether to save blocks/items placed with WorldEdit in creative mode and remove their drops
   * **extended**: whether to save blocks/items placed with WorldEdit in any gamemode and remove their drops (above must be true)
 * **separate-invs**: whether creative and survival/adventure inventories should be separate
-* **remove-invalid-items**: REQUIRES PROTCOLLIB  
+* **remove-invalid-items**: REQUIRES PROTOCOLLIB  
 Whether to remove invalid items (with custom NBT, too long names, too big enchantment levels etc) from creative players' inventories.  
 Invalid items include _BARRIER, COMMAND, COMMAND_CHAIN, COMMAND_REPEATING, COMMAND_MINECART, HUGE_MUSHROOM_1, HUGE_MUSHROOM_2, MOB_SPAWNER, GRASS_PATH, STRUCTURE_BLOCK, STRUCTURE_VOID, DRAGON_EGG_
 * **disabled-worlds**: list of worlds this plugin is disabled in; by default, creative players can't travel to worlds listed here; if you want to allow every world, delete the list and put _[]_ after _disabled-worlds:_
